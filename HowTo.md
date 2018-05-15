@@ -136,3 +136,32 @@ Profiling will deliver the following picture:
 [[images/cube2.png]]
 
 ## Trace an Application
+
+Finally you can trace you application as well. To do so you need to export `SCOREP_ENABLE_TRACING=true`. So your code might look like:
+
+```
+export SCOREP_EXPERIMENT_DIRECTORY=test_dir
+export SCOREP_ENABLE_TRACING=true
+python3 -m scorep test_sleep.py
+```
+
+Now your folder looks like:
+
+```
+profile.cubex
+scorep.cfg
+scorep.fgp 
+traces
+traces.def
+traces.otf2
+```
+
+To visualise otf2 files you'll need Vampir. Unfortunate Vampir is not for free, but you can retrive a test license from [vampir.eu](https://www.vampir.eu/downloads/demo)
+
+If you visualise your trace using Vampir you end up with the following picture:
+
+[[images/Vampir1.png]]
+
+This looks quite simple, but once you have a parrallel MPI application this insight becomes quite helpful, like in the picture below:
+
+[[images/Vampir3.png]]
