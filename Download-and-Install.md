@@ -1,4 +1,3 @@
-# Download and Install
 ## Score-P
 
 First you need to download and install Score-P. On a typically debian based System you simply need to tpye the following in your shell:
