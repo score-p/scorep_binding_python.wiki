@@ -125,3 +125,14 @@ cube test_dir/profile.cubex
 
 This will show you the following picture:
 
+[[images/cube.png]]
+
+As you can see, we have a function, that just does some pointless sleeping :smile: .
+
+Now we are able to fix this. Just change the code, as done in `test_nosleep.py`.
+
+Profiling will deliver the following picture:
+
+[[images/cube2.png]]
+
+## Trace an Application
