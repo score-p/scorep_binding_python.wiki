@@ -10,4 +10,4 @@ This HowTo will give you a short introduction how to set up Score-P, how to Trac
 
 [[Profile-and-Trace-an-Application]]
 
-<a name="fn1"><sup>1</sup></a> 'trace'/'tracing' is used interchangeable here, it is also possible to producing a profile
+<a name="fn1"><sup>1</sup></a> 'trace'/'tracing' is used interchangeable here, it is also possible to produce a profile
