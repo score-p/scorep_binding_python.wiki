@@ -68,18 +68,19 @@ export SCOREP_ENABLE_TRACING=true
 python3 -m scorep test_sleep.py
 ```
 
-Now your folder looks like:
+Now your experiment directory `test_dir` should look like:
 
 ```
 profile.cubex
 scorep.cfg
 scorep.fgp 
-traces
+traces/
 traces.def
 traces.otf2
+…
 ```
 
-To visualise otf2 files you will need Vampir. Unfortunate Vampir is not free, but you can retrieve a test license from [vampir.eu](https://www.vampir.eu/downloads/demo)
+To visualise OTF2 files you can use Vampir. Vampir is a commercial product, but you can retrieve a demo license from [vampir.eu](https://www.vampir.eu/downloads/demo)
 
 If you visualise your trace using Vampir you end up with the following picture:
 
