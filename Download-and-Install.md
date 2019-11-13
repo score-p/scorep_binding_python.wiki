@@ -1,6 +1,6 @@
 ## Score-P
 
-First, you need to download and install Score-P. On a typically Debian based System you simply need to tpye the following in your shell:
+First, you need to download and install Score-P. On a typically Debian based System you simply need to type the following in your shell:
 
 ```
 wget https://www.vi-hps.org/cms/upload/packages/scorep/scorep-6.0.tar.gz
