@@ -22,6 +22,22 @@ You can change the install location by specifying
 ```
 
 Please be sure to set the `$LD_LIBRARY_PATH` and `$PATH` adequately.
+Please also make sure, that the gcc-compiler plugin is used. E.g.
+```
+scorep-info config-summary | grep -A3 "Score-P (GCC plug-in):"
+```
+should deliver something like:
+```
+    Score-P (GCC plug-in):
+      GCC plug-in support:      yes, using the C++ compiler and -I/usr/lib/gcc/x86_64-linux-gnu/9/plugin/include
+      Compiler used:            g++-9 -std=c++11
+
+```
+If you get something else, please install the gcc plugin headers, e.g. by doing
+```
+sudo apt install gcc-9-plugin-dev
+```
+for gcc 9.
 
 For Ubuntu LTS based systems, there is a PPA available: [[https://launchpad.net/~andreasgocht/+archive/ubuntu/scorep]]. However, please be aware, that this PPA is not officially supported.
 
