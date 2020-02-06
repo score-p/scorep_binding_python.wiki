@@ -39,6 +39,7 @@ sudo apt install gcc-9-plugin-dev
 ```
 for gcc 9.
 
+### Ubuntu
 For Ubuntu LTS based systems, there is a PPA available: [[https://launchpad.net/~andreasgocht/+archive/ubuntu/scorep]]. However, please be aware, that this PPA is not officially supported.
 
 ## Cube
