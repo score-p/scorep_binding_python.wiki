@@ -65,6 +65,7 @@ Finally, you can trace you application as well. To do so you need to export `SCO
 ```
 export SCOREP_EXPERIMENT_DIRECTORY=test_dir
 export SCOREP_ENABLE_TRACING=true
+export SCOREP_TOTAL_MEMORY=3G
 python3 -m scorep test_sleep.py
 ```
 
